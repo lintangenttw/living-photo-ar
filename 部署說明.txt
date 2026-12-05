@@ -1,0 +1,9 @@
+MerryXmasEveryone V1.1｜部署說明
+
+1. 先下載 christmas-card.png（原始圖卡，不要裁切或修改）。
+2. 在 Safari 開啟 https://hiukim.github.io/mind-ar-js-doc/tools/compile/ ，選取圖卡，按 Start，完成後 Download，將檔案命名為 targets.mind。若手機編譯不成功，請使用電腦瀏覽器。
+3. GitHub 原有 MerryXmasEveryone 儲存庫 → Code 旁的 ... → Upload file。上傳 index.html、christmas-card.png、targets.mind 至 main 根目錄。保持 index.html 名稱不變；同名即更新。Commit message: V1.1 Christmas card and transparent 3D AR.
+4. Pages 自動發布。從原網站開啟，允許相機，對準另一裝置或列印的原始圖卡。
+
+本包沒有 targets.mind，必須完成第 2 步。網頁已使用相對路徑 ./targets.mind 及 ./christmas-card.png，無須修改程式。
+依賴網路載入 Three.js 0.160.0、MindAR 1.2.5，尚未在 iPhone 相機上實測。
